@@ -12,6 +12,13 @@ jobs:
         with:
           distribution: temurin
           java-version: 17
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: 8.7
+      - name: Placeholder orb image
+        run: |
+          mkdir -p android/app/src/main/res/drawable-nodpi
+          python3 -c "from PIL import Image,ImageDraw; im=Image.new('RGB',(512,512),(20,10,40)); d=ImageDraw.Draw(im); d.ellipse([56,56,456,456],fill=(140,90,255)); im.save('android/app/src/main/res/drawable-nodpi/glass_orb.jpg'); im.save('android/app/src/main/res/drawable-nodpi/ic_launcher_foreground.png')"
       - name: Build debug APK
         working-directory: android
         run: gradle assembleDebug --no-daemon
