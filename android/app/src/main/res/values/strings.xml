@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Arjun Assistant</string>
+    <string name="controls_name" translatable="false">Arjun Controls</string>
+    <string name="controls_description">During a session you start, Arjun Assistant reads the screen, shows a pointer, and taps, scrolls and types for you. Tap Stop in Arjun Assistant or its notification to end control at any time. No session time limit.</string>
+    <string name="widget_name">Start Arjun</string>
+    <string name="widget_description">Start a voice session with Arjun Assistant.</string>
+</resources>

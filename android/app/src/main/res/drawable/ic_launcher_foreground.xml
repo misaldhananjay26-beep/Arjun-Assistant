@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- Letter A (Arjuna) with an arrow through it -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M54,20 L84,86 L72,86 L65.5,70 L42.5,70 L36,86 L24,86 Z M54,42 L47.5,59 L60.5,59 Z" />
+    <path android:fillColor="#0B1220"
+        android:pathData="M20,64 L88,64 L88,69 L20,69 Z" />
+    <path android:fillColor="#0B1220"
+        android:pathData="M80,56 L94,66.5 L80,77 Z" />
+</vector>
