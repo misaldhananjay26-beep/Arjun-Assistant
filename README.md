@@ -59,6 +59,24 @@ read before screenshots, so clicks land on real buttons.
    Allow restricted settings first), Autostart + Battery unrestricted
 3. Tap the mic: **"Open YouTube"**
 
+## Troubleshooting
+
+- **"App not installed" when updating:** builds from V29 onward use a
+  new signing key, so Android cannot install them over an older build.
+  Uninstall the old app once, then install the new APK; later updates
+  install over the top again. Uninstalling removes app data, so redo
+  the SETUP card permissions and re-enter your optional cloud API key.
+- **Accessibility toggle greyed out (iQOO/vivo and some OEMs):** open
+  App info -> menu -> **Allow restricted settings**, then enable
+  **Arjun Controls** again.
+- **Arjun stops listening in the background:** set Battery to
+  **Unrestricted** and allow **Autostart** for the app, then reopen it
+  and tap the mic once to restart the voice session.
+- **A command is heard but nothing happens:** open the in-app
+  Diagnostics screen and check microphone, overlay and accessibility
+  status there before reinstalling — most failures are a permission
+  that an OEM battery saver switched off.
+
 ## Build
 
 JDK 17, Android SDK 34, Gradle 8.7. Zero third-party dependencies.
