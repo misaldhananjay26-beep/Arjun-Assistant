@@ -26,3 +26,20 @@ Say in English, Hinglish or Hindi. Examples:
 
 ## Teach your own
 - Yaad rakho jab main bolu study time to pomodoro lagao
+
+## Wake and stop
+- Say "Arjuna" to wake, tap the orb to interrupt, long-press to stop
+- Captions default to Indian English; Hindi commands still work
+
+## More daily tools
+- QR scan karo / Speed test / Train status
+- Translate karo / Is word ka matlab
+- Strong password banao (copied to clipboard, never spoken)
+- Screen time kitna hai / Phone dhundo (full volume + torch)
+- Paani kitna piya / Breathing exercise / Stopwatch
+- Discount calculate karo / Bill split karo / BMI batao
+
+## Safety, always
+- Password, OTP and UPI PIN entry is always refused
+- Payment apps open by name; the PIN is always typed by you
+- Send, delete and payment actions ask for confirmation first
